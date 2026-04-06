@@ -26,7 +26,21 @@ return [
         'active' => 'نشط',
         'inactive' => 'غير نشط',
         'short_name' => 'الاسم المختصر',
-
+        'light_site_logo' => 'الشعار (فاتح)',
+        'dark_site_logo' => 'الشعار (داكن)',
+        'favicon' => 'أيقونة الموقع',
+        'phone' => 'رقم الهاتف',
+        'address' => 'العنوان',
+        'copyright' => 'حقوق النشر',
+        'header_content' => 'محتوى الهيدر',
+        'app_pages' => 'صفحات التطبيق',
+        'about_us' => 'من نحن',
+        'terms_and_conditions' => 'الشروط والأحكام',
+        'privacy_policy' => 'سياسة الخصوصية',
+        'our_advantages' => 'مميزاتنا',
+        'social_links' => 'روابط التواصل',
+        'link' => 'الرابط',
+        'icon' => 'الايقونه'
     ],
     'options' => [
         'yes' => 'نعم',
@@ -69,15 +83,11 @@ return [
         'general_information' => 'البيانات الأساسية',
         'location_information' => 'بيانات الموقع',
 
-
     ],
-
-    
 
     'notifications' => [
 
     ],
-
 
     'fields' => [
         'name' => 'الاسم',

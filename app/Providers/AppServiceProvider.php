@@ -26,10 +26,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        FilamentView::registerRenderHook(
-            'panels::scripts.after',
-            fn(): string => Blade::render('resources/css/filament/admin/theme.css'),
-        );
+        
         LanguageSwitch::configureUsing(function (LanguageSwitch $switch) {
             $switch
                 ->locales(['ar', 'en'])
